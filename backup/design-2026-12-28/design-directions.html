@@ -1,0 +1,1981 @@
+<title>Arah Desain Undangan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Halaman pembanding empat arah desain untuk undangan pernikahan Pria & Wanita: Editorial, Art Deco, Heritage, dan varian Editorial Makassar × Bugis. Setiap arah menampilkan mockup hero, contoh section, palet warna, tipografi, dan karakter visualnya. Dibuat untuk memilih arah sebelum mengubah website undangan. Istilah lain: style tile, design direction, moodboard undangan, adat Makassar Bugis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,400..700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;family=Inter+Tight:wght@400;500;600&amp;family=Jost:wght@300;400;500;600&amp;family=Marcellus&amp;display=swap" rel="stylesheet">
+<style>
+  /* Design plan: studio proof sheet — cool paper, ink, one cobalt registration accent.
+     Three invitation worlds sit inside browser frames, each with its own palette and type. */
+
+  :root {
+    --paper: #f1f2ef;
+    --ink: #15181a;
+    --muted: #656b6e;
+    --rule: rgba(21, 24, 26, 0.14);
+    --rule-strong: rgba(21, 24, 26, 0.28);
+    --accent: #1d4ed8;
+    --card: #fafaf8;
+    --chip: rgba(21, 24, 26, 0.05);
+    --shadow: 0 30px 70px rgba(20, 24, 28, 0.16);
+    --sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+    --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #101214;
+      --ink: #e9ecea;
+      --muted: #9aa2a0;
+      --rule: rgba(233, 236, 234, 0.14);
+      --rule-strong: rgba(233, 236, 234, 0.28);
+      --accent: #7c97ff;
+      --card: #171a1c;
+      --chip: rgba(233, 236, 234, 0.06);
+      --shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper: #101214;
+    --ink: #e9ecea;
+    --muted: #9aa2a0;
+    --rule: rgba(233, 236, 234, 0.14);
+    --rule-strong: rgba(233, 236, 234, 0.28);
+    --accent: #7c97ff;
+    --card: #171a1c;
+    --chip: rgba(233, 236, 234, 0.06);
+    --shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+    color-scheme: dark;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  button {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--paper);
+    z-index: 30;
+  }
+
+  .shell {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+
+  /* Masthead */
+
+  .masthead {
+    padding-block: clamp(2rem, 5vw, 4.25rem) clamp(1.5rem, 3vw, 2.5rem);
+  }
+
+  .masthead-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 0.85rem;
+  }
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .masthead h1 {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: clamp(2.8rem, 7vw, 5.8rem);
+    line-height: 0.94;
+    letter-spacing: -0.045em;
+    margin: clamp(1.5rem, 3vw, 2.5rem) 0 1rem;
+    max-width: 14ch;
+    text-wrap: balance;
+  }
+
+  .masthead h1 em {
+    font-style: normal;
+    color: var(--accent);
+  }
+
+  .lede {
+    max-width: 58ch;
+    margin: 0;
+    color: var(--muted);
+    font-size: clamp(0.98rem, 1.5vw, 1.1rem);
+    line-height: 1.6;
+  }
+
+  .masthead-meta {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .masthead-meta span::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border: 1px solid var(--accent);
+    margin-right: 0.5rem;
+    vertical-align: 1px;
+  }
+
+  /* Tabs */
+
+  .tabs-band {
+    position: sticky;
+    top: env(safe-area-inset-top, 0px);
+    z-index: 20;
+    background: var(--paper);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .tabs-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: flex;
+    gap: 0.25rem;
+  }
+
+  .tab {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.95rem 0.5rem;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--sans);
+    font-size: 0.86rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    transition: color 150ms ease, border-color 150ms ease;
+  }
+
+  .tab:hover {
+    color: var(--ink);
+  }
+
+  .tab[aria-selected="true"] {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
+
+  .tab-letter {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    color: var(--accent);
+  }
+
+  .tab-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--dot);
+    flex: 0 0 auto;
+  }
+
+  /* Panels */
+
+  .panel {
+    padding-block: clamp(1.75rem, 4vw, 3rem) clamp(3rem, 6vw, 5rem);
+    scroll-margin-top: 4.5rem;
+  }
+
+  .panel-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 1.25rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .panel-index {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--accent);
+  }
+
+  .panel h2 {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+    letter-spacing: -0.03em;
+    margin: 0;
+  }
+
+  .panel-sub {
+    margin: 0;
+    color: var(--muted);
+    flex: 1 1 280px;
+    font-size: 0.98rem;
+  }
+
+  .mood {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+  }
+
+  .mood span {
+    font-family: var(--mono);
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border: 1px solid var(--rule);
+    padding: 0.3rem 0.5rem;
+    border-radius: 999px;
+  }
+
+  /* Mockup frame */
+
+  .mockup {
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--card);
+    box-shadow: var(--shadow);
+  }
+
+  .browser {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.55rem 0.8rem;
+    border-bottom: 1px solid var(--rule);
+    background: var(--card);
+  }
+
+  .dots {
+    display: flex;
+    gap: 5px;
+    flex: 0 0 auto;
+  }
+
+  .dots i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--rule-strong);
+  }
+
+  .url {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    background: var(--chip);
+    border-radius: 4px;
+    padding: 0.22rem 0.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .live {
+    flex: 0 0 auto;
+    font-family: var(--mono);
+    font-size: 0.55rem;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+  }
+
+  .screen {
+    display: block;
+  }
+
+  /* Details */
+
+  .details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .detail {
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--rule);
+    min-width: 0;
+  }
+
+  .detail:nth-child(odd) {
+    padding-right: clamp(1rem, 3vw, 2rem);
+  }
+
+  .detail:nth-child(even) {
+    padding-left: clamp(1rem, 3vw, 2rem);
+    border-left: 1px solid var(--rule);
+  }
+
+  .detail-label {
+    display: block;
+    font-family: var(--mono);
+    font-size: 0.58rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+
+  .detail p {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    max-width: 48ch;
+  }
+
+  .swatches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+  }
+
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    gap: 0.28rem;
+    min-width: 62px;
+    flex: 0 0 auto;
+  }
+
+  .swatch i {
+    display: block;
+    width: 100%;
+    height: 28px;
+    background: var(--sw);
+    border: 1px solid var(--rule);
+  }
+
+  .swatch b {
+    font-size: 0.68rem;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .swatch small {
+    font-family: var(--mono);
+    font-size: 0.55rem;
+    color: var(--muted);
+    letter-spacing: 0.03em;
+  }
+
+  .spec-display {
+    display: block;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    margin-bottom: 0.3rem;
+  }
+
+  .spec-body {
+    display: block;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .spec-a .spec-display {
+    font-family: "Fraunces", serif;
+    font-weight: 400;
+  }
+
+  .spec-a .spec-body {
+    font-family: "Inter Tight", sans-serif;
+  }
+
+  .spec-b .spec-display {
+    font-family: "Bodoni Moda", serif;
+    font-weight: 400;
+  }
+
+  .spec-b .spec-body {
+    font-family: "Jost", sans-serif;
+  }
+
+  .spec-c .spec-display {
+    font-family: "Marcellus", serif;
+    font-weight: 400;
+  }
+
+  .spec-c .spec-body {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.95rem;
+  }
+
+  /* ===== A. Editorial ===== */
+
+  .ed-hero {
+    position: relative;
+    isolation: isolate;
+    min-height: clamp(360px, 48vw, 520px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    color: #f5f0e8;
+    background: #171614;
+    overflow: hidden;
+  }
+
+  .ed-photo {
+    position: absolute;
+    inset: 0;
+    background: url("img/galery/galery-1.jpg") center 35% / cover no-repeat;
+    filter: saturate(0.62) sepia(0.18) contrast(1.03) brightness(0.86);
+  }
+
+  .ed-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(23, 22, 20, 0.88) 0%, rgba(23, 22, 20, 0.42) 55%, rgba(23, 22, 20, 0.12) 100%),
+      linear-gradient(0deg, rgba(23, 22, 20, 0.72), transparent 48%);
+    z-index: 0;
+  }
+
+  .ed-top,
+  .ed-content,
+  .ed-bottom,
+  .ed-side {
+    position: relative;
+    z-index: 1;
+  }
+
+  .ed-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.64rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(245, 240, 232, 0.8);
+  }
+
+  .ed-mark {
+    font-family: "Fraunces", serif;
+    font-size: 1.05rem;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #f5f0e8;
+  }
+
+  .ed-mark i {
+    font-style: italic;
+    color: #d98a5f;
+  }
+
+  .ed-content {
+    margin-top: auto;
+    max-width: 34rem;
+  }
+
+  .ed-eyebrow {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: #d9cfc0;
+  }
+
+  .ed-names {
+    font-family: "Fraunces", serif;
+    font-weight: 300;
+    font-size: clamp(3rem, 7vw, 5.4rem);
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    margin: 0.5rem 0 0.75rem;
+    color: #f5f0e8;
+  }
+
+  .ed-names em {
+    font-style: italic;
+    font-weight: 300;
+    color: #d98a5f;
+  }
+
+  .ed-date {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    color: #e8dfd2;
+    margin: 0 0 1.25rem;
+  }
+
+  .ed-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #f5f0e8;
+    border-bottom: 1px solid rgba(245, 240, 232, 0.5);
+    padding-bottom: 0.28rem;
+  }
+
+  .ed-side {
+    position: absolute;
+    right: 1.1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.58rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: rgba(245, 240, 232, 0.6);
+  }
+
+  .ed-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.56rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245, 240, 232, 0.6);
+    border-top: 1px solid rgba(245, 240, 232, 0.2);
+    padding-top: 0.75rem;
+    margin-top: 1.5rem;
+  }
+
+  .ed-section {
+    background: #f5f0e8;
+    color: #171614;
+    padding: clamp(1.25rem, 3.5vw, 2.5rem);
+  }
+
+  .ed-secthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgba(23, 22, 20, 0.2);
+    padding-bottom: 0.7rem;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #7a7368;
+  }
+
+  .ed-secthead span:last-child {
+    font-family: "Fraunces", serif;
+    font-size: 1rem;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #171614;
+  }
+
+  .ed-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: 1.5rem;
+    margin-top: 1.2rem;
+    align-items: end;
+  }
+
+  .ed-grid p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: #5c574e;
+    margin: 0;
+    max-width: 34ch;
+  }
+
+  .ed-strip {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 1fr;
+    gap: 0.5rem;
+    align-items: end;
+  }
+
+  .ed-strip img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    filter: saturate(0.7) sepia(0.12);
+  }
+
+  .ed-strip img:nth-child(2) {
+    height: 82px;
+  }
+
+  /* ===== B. Art Deco ===== */
+
+  .ad-hero {
+    position: relative;
+    isolation: isolate;
+    min-height: clamp(380px, 50vw, 540px);
+    display: grid;
+    place-items: center;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: #0e2a2b;
+    color: #f7f3ea;
+    overflow: hidden;
+  }
+
+  .ad-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("img/bg.jpg") center / cover no-repeat;
+    opacity: 0.08;
+    filter: sepia(1) saturate(3) brightness(1.15);
+    mix-blend-mode: screen;
+    z-index: 0;
+  }
+
+  .ad-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 28%, rgba(200, 169, 106, 0.2), transparent 62%);
+    z-index: 0;
+  }
+
+  .ad-fan {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 190px;
+    height: 72px;
+    opacity: 0.65;
+    z-index: 1;
+  }
+
+  .ad-frame {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 560px);
+    border: 1px solid rgba(200, 169, 106, 0.6);
+    outline: 1px solid rgba(200, 169, 106, 0.25);
+    outline-offset: 7px;
+    padding: clamp(1.75rem, 4vw, 2.6rem) clamp(1rem, 3vw, 2rem);
+    text-align: center;
+  }
+
+  .ad-corner {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-color: rgba(200, 169, 106, 0.85);
+    border-style: solid;
+  }
+
+  .ad-corner.tl {
+    top: -1px;
+    left: -1px;
+    border-width: 1px 0 0 1px;
+  }
+
+  .ad-corner.tr {
+    top: -1px;
+    right: -1px;
+    border-width: 1px 1px 0 0;
+  }
+
+  .ad-corner.bl {
+    bottom: -1px;
+    left: -1px;
+    border-width: 0 0 1px 1px;
+  }
+
+  .ad-corner.br {
+    bottom: -1px;
+    right: -1px;
+    border-width: 0 1px 1px 0;
+  }
+
+  .ad-top {
+    font-family: "Jost", sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #c8a96a;
+  }
+
+  .ad-mono {
+    width: 62px;
+    height: 62px;
+    margin: 1.25rem auto 0.85rem;
+    border: 1px solid rgba(200, 169, 106, 0.7);
+    transform: rotate(45deg);
+    display: grid;
+    place-items: center;
+  }
+
+  .ad-mono span {
+    transform: rotate(-45deg);
+    font-family: "Bodoni Moda", serif;
+    font-size: 1.05rem;
+    letter-spacing: 0.08em;
+    color: #c8a96a;
+    white-space: nowrap;
+  }
+
+  .ad-mono span i {
+    font-style: italic;
+  }
+
+  .ad-names {
+    font-family: "Bodoni Moda", serif;
+    font-weight: 400;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    line-height: 1;
+    margin: 0.25rem 0 1rem;
+    letter-spacing: 0.01em;
+    color: #f7f3ea;
+  }
+
+  .ad-names i {
+    font-style: italic;
+    font-weight: 400;
+    color: #c8a96a;
+  }
+
+  .ad-rule {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    color: #c8a96a;
+    font-family: "Jost", sans-serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+  }
+
+  .ad-rule span {
+    width: 46px;
+    height: 1px;
+    background: rgba(200, 169, 106, 0.5);
+  }
+
+  .ad-place {
+    font-family: "Jost", sans-serif;
+    font-size: 0.58rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(247, 243, 234, 0.65);
+    margin: 1rem 0 0;
+  }
+
+  .ad-section {
+    background: #0b1f20;
+    color: #f7f3ea;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    border-top: 1px solid rgba(200, 169, 106, 0.25);
+  }
+
+  .ad-label {
+    display: block;
+    text-align: center;
+    font-family: "Jost", sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #c8a96a;
+    margin-bottom: 1.2rem;
+  }
+
+  .ad-events {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 1.25rem;
+    text-align: center;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  .ad-events h4 {
+    font-family: "Bodoni Moda", serif;
+    font-weight: 400;
+    font-size: 1.12rem;
+    margin: 0 0 0.35rem;
+    color: #f7f3ea;
+  }
+
+  .ad-events p {
+    font-family: "Jost", sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    color: #c8a96a;
+    margin: 0 0 0.25rem;
+  }
+
+  .ad-events span {
+    font-family: "Jost", sans-serif;
+    font-size: 0.62rem;
+    color: rgba(247, 243, 234, 0.6);
+  }
+
+  .ad-divider {
+    background: linear-gradient(rgba(200, 169, 106, 0.08), rgba(200, 169, 106, 0.6), rgba(200, 169, 106, 0.08));
+  }
+
+  .ad-ticket {
+    position: relative;
+    max-width: 560px;
+    margin: 1.5rem auto 0;
+    border: 1px dashed rgba(200, 169, 106, 0.45);
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-family: "Jost", sans-serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #c8a96a;
+  }
+
+  .ad-ticket::before,
+  .ad-ticket::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #0b1f20;
+    border: 1px dashed rgba(200, 169, 106, 0.45);
+    transform: translateY(-50%);
+  }
+
+  .ad-ticket::before {
+    left: -7px;
+  }
+
+  .ad-ticket::after {
+    right: -7px;
+  }
+
+  /* ===== C. Heritage ===== */
+
+  .hr-hero {
+    position: relative;
+    isolation: isolate;
+    min-height: clamp(380px, 50vw, 540px);
+    display: grid;
+    place-items: center;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    color: #efe6d8;
+    overflow: hidden;
+  }
+
+  .hr-photo {
+    position: absolute;
+    inset: 0;
+    isolation: isolate;
+    background: url("img/galery/galery-4.jpg") center 40% / cover no-repeat;
+    filter: grayscale(1) contrast(1.08) brightness(0.82);
+  }
+
+  .hr-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #3b1f1b;
+    mix-blend-mode: color;
+    opacity: 0.78;
+  }
+
+  .hr-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(59, 31, 27, 0.12), rgba(28, 13, 11, 0.86) 78%);
+    z-index: 0;
+  }
+
+  .hr-frame {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 590px);
+    border: 1px solid rgba(201, 162, 39, 0.55);
+    padding: clamp(1.6rem, 4vw, 2.5rem);
+    text-align: center;
+    background: rgba(40, 18, 16, 0.34);
+    backdrop-filter: blur(2px);
+  }
+
+  .hr-frame::before {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(201, 162, 39, 0.2);
+    pointer-events: none;
+  }
+
+  .hr-orn {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-color: rgba(201, 162, 39, 0.7);
+    border-style: solid;
+  }
+
+  .hr-orn.tl {
+    top: 8px;
+    left: 8px;
+    border-width: 1px 0 0 1px;
+  }
+
+  .hr-orn.tr {
+    top: 8px;
+    right: 8px;
+    border-width: 1px 1px 0 0;
+  }
+
+  .hr-orn.bl {
+    bottom: 8px;
+    left: 8px;
+    border-width: 0 0 1px 1px;
+  }
+
+  .hr-orn.br {
+    bottom: 8px;
+    right: 8px;
+    border-width: 0 1px 1px 0;
+  }
+
+  .hr-top {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: #c9a227;
+  }
+
+  .hr-names {
+    font-family: "Marcellus", serif;
+    font-weight: 400;
+    font-size: clamp(2.4rem, 5.5vw, 4rem);
+    line-height: 1.05;
+    margin: 1rem 0 0.75rem;
+    color: #f4ebdd;
+  }
+
+  .hr-names i {
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    font-weight: 400;
+    color: #c9a227;
+  }
+
+  .hr-rule {
+    display: block;
+    position: relative;
+    width: 80px;
+    height: 1px;
+    background: rgba(201, 162, 39, 0.6);
+    margin: 0 auto 1rem;
+  }
+
+  .hr-rule::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    background: #c9a227;
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+
+  .hr-date {
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    margin: 0 0 0.35rem;
+    color: #efe6d8;
+  }
+
+  .hr-place {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(239, 230, 216, 0.7);
+    margin: 0;
+  }
+
+  .hr-pattern {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 14px;
+    background-image: radial-gradient(circle at 50% 50%, rgba(201, 162, 39, 0.55) 1px, transparent 1.6px);
+    background-size: 14px 14px;
+    opacity: 0.55;
+    z-index: 1;
+  }
+
+  .hr-section {
+    background: #efe6d8;
+    color: #3b1f1b;
+    padding: clamp(1.5rem, 4vw, 2.75rem);
+    position: relative;
+  }
+
+  .hr-section-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.5fr);
+    gap: clamp(1.25rem, 3vw, 2rem);
+    align-items: end;
+  }
+
+  .hr-section::before {
+    content: "";
+    display: block;
+    height: 12px;
+    margin: calc(-1 * clamp(1.5rem, 4vw, 2.75rem)) 0 clamp(1.25rem, 3vw, 2rem);
+    background-image: radial-gradient(circle at 50% 50%, rgba(59, 31, 27, 0.35) 1px, transparent 1.6px);
+    background-size: 12px 12px;
+  }
+
+  .hr-eyebrow {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.66rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #8a5a2b;
+  }
+
+  .hr-section h4 {
+    font-family: "Marcellus", serif;
+    font-weight: 400;
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    margin: 0.35rem 0 1rem;
+    color: #3b1f1b;
+  }
+
+  .hr-events {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    border-top: 1px solid rgba(59, 31, 27, 0.2);
+    padding-top: 1rem;
+  }
+
+  .hr-events h5 {
+    font-family: "Marcellus", serif;
+    font-size: 0.95rem;
+    margin: 0 0 0.25rem;
+    color: #3b1f1b;
+  }
+
+  .hr-events p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.88rem;
+    margin: 0;
+    color: #6b4a3e;
+  }
+
+  .hr-inset {
+    margin-top: 0;
+    border: 1px solid rgba(201, 162, 39, 0.6);
+    padding: 6px;
+    width: 100%;
+  }
+
+  .hr-inset img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    filter: saturate(0.7) sepia(0.15);
+  }
+
+  /* ===== D. Editorial — Makassar × Bugis ===== */
+
+  .ed-hero--mb {
+    background: #2b1211;
+  }
+
+  .ed-photo--mb {
+    background-image: url("img/galery/galery-2.jpg");
+    filter: saturate(0.55) sepia(0.22) contrast(1.03) brightness(0.82);
+  }
+
+  .ed-hero--mb::after {
+    background:
+      linear-gradient(180deg, rgba(43, 18, 17, 0.6), transparent 30%),
+      linear-gradient(270deg, rgba(43, 18, 17, 0.5), transparent 24%),
+      linear-gradient(90deg, rgba(43, 18, 17, 0.92) 0%, rgba(43, 18, 17, 0.48) 55%, rgba(43, 18, 17, 0.18) 100%),
+      linear-gradient(0deg, rgba(43, 18, 17, 0.8), transparent 48%);
+  }
+
+  .ed-hero--mb .ed-top {
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+  }
+
+  .ed-hero--mb .ed-mark i,
+  .ed-hero--mb .ed-names em {
+    color: #b8912f;
+  }
+
+  .ed-hero--mb .ed-cta {
+    border-bottom-color: rgba(184, 145, 47, 0.65);
+  }
+
+  .ed-hero--mb .ed-side {
+    color: rgba(217, 192, 138, 0.75);
+  }
+
+  .mb-gold {
+    color: #d9c08a;
+    font-weight: 500;
+  }
+
+  .mb-tenun {
+    display: flex;
+    gap: 4px;
+    padding: 10px 16px;
+    background: #f6f1e7;
+  }
+
+  .mb-tenun i {
+    height: 2px;
+    flex: 1;
+  }
+
+  .mb-tenun i:nth-child(1) {
+    flex: 2;
+    background: #6b1f24;
+  }
+
+  .mb-tenun i:nth-child(2) {
+    flex: 1;
+    background: #b8912f;
+  }
+
+  .mb-tenun i:nth-child(3) {
+    flex: 1;
+    background: #24463a;
+  }
+
+  .mb-tenun i:nth-child(4) {
+    flex: 2;
+    background: #6b1f24;
+  }
+
+  .ed-section--mb {
+    background: #f6f1e7;
+  }
+
+  .ed-section--mb .ed-secthead {
+    border-bottom-color: rgba(184, 145, 47, 0.5);
+  }
+
+  .ed-section--mb .ed-secthead span:first-child {
+    color: #6b1f24;
+  }
+
+  .ed-section--mb .ed-grid p {
+    color: #5a524a;
+  }
+
+  .ed-section--mb .ed-strip img {
+    filter: saturate(0.78) sepia(0.16) contrast(1.02);
+  }
+
+  /* Comparison */
+
+  .compare {
+    padding-block: clamp(2.5rem, 5vw, 4rem);
+    border-top: 1px solid var(--rule);
+  }
+
+  .compare h2 {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    letter-spacing: -0.03em;
+    margin: 0.5rem 0 1.5rem;
+  }
+
+  .compare-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .compare-card {
+    border: 1px solid var(--rule);
+    background: var(--card);
+    padding: 1.1rem;
+    border-radius: 8px;
+    min-width: 0;
+  }
+
+  .compare-card .letter {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    color: var(--accent);
+    letter-spacing: 0.14em;
+  }
+
+  .compare-card h3 {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 1.25rem;
+    margin: 0.3rem 0 0.8rem;
+    letter-spacing: -0.02em;
+  }
+
+  .compare-card dl {
+    margin: 0;
+    display: grid;
+    gap: 0.55rem;
+  }
+
+  .compare-card dt {
+    font-family: var(--mono);
+    font-size: 0.55rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .compare-card dd {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+
+  .note {
+    padding: 1.25rem 1.5rem;
+    border-left: 3px solid var(--accent);
+    background: var(--chip);
+    margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .note .eyebrow {
+    display: block;
+    margin-bottom: 0.4rem;
+  }
+
+  .note p {
+    margin: 0;
+    max-width: 72ch;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-block: 1.25rem 3rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--mono);
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Responsive */
+
+  @media (max-width: 1000px) {
+    .compare-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 620px) {
+    .compare-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .tabs-inner {
+      flex-wrap: wrap;
+    }
+
+    .tab {
+      flex: 1 1 calc(50% - 0.25rem);
+    }
+
+    .panel {
+      scroll-margin-top: 7rem;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .details {
+      grid-template-columns: 1fr;
+    }
+
+    .detail:nth-child(odd),
+    .detail:nth-child(even) {
+      padding-left: 0;
+      padding-right: 0;
+      border-left: 0;
+    }
+
+    .ed-grid {
+      grid-template-columns: 1fr;
+      gap: 1.1rem;
+    }
+
+    .ed-side {
+      display: none;
+    }
+
+    .hr-events {
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+
+    .hr-section-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hr-inset {
+      width: min(100%, 220px);
+      margin-top: 0.5rem;
+    }
+
+    .hr-inset img {
+      height: 100px;
+    }
+  }
+
+  @media (max-width: 520px) {
+    .tab {
+      font-size: 0.78rem;
+      gap: 0.35rem;
+      padding: 0.85rem 0.3rem;
+    }
+
+    .tab-dot {
+      display: none;
+    }
+
+    .ad-events {
+      gap: 0.75rem;
+    }
+
+    .ad-events h4 {
+      font-size: 0.95rem;
+    }
+
+    .ad-ticket {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.4rem;
+    }
+
+    .ed-strip img {
+      height: 86px;
+    }
+
+    .ed-strip img:nth-child(2) {
+      height: 64px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+</style>
+
+<div class="shell">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span class="eyebrow">Design directions — 04</span>
+      <span class="eyebrow">Pria &amp; Wanita · 02.07.2027</span>
+    </div>
+    <h1>Arah desain <em>undangan</em></h1>
+    <p class="lede">Empat arah visual untuk undangan yang sama: tiga arah dasar, plus satu varian Editorial dengan warna Makassar × Bugis. Foto, konten, dan strukturnya tidak berubah — yang berubah adalah tipografi, palet, dan cara halaman membawa diri.</p>
+    <div class="masthead-meta">
+      <span>Mockup, bukan hasil akhir</span>
+      <span>Foto dari proyek Anda</span>
+    </div>
+  </header>
+</div>
+
+<div class="tabs-band">
+  <div class="tabs-inner" role="tablist" aria-label="Pilih arah desain">
+    <button class="tab" id="tab-editorial" role="tab" aria-selected="true" aria-controls="panel-editorial" data-key="editorial" tabindex="0">
+      <span class="tab-letter">A</span> Editorial
+      <span class="tab-dot" style="--dot:#b4552d"></span>
+    </button>
+    <button class="tab" id="tab-art-deco" role="tab" aria-selected="false" aria-controls="panel-art-deco" data-key="art-deco" tabindex="-1">
+      <span class="tab-letter">B</span> Art Deco
+      <span class="tab-dot" style="--dot:#c8a96a"></span>
+    </button>
+    <button class="tab" id="tab-heritage" role="tab" aria-selected="false" aria-controls="panel-heritage" data-key="heritage" tabindex="-1">
+      <span class="tab-letter">C</span> Heritage
+      <span class="tab-dot" style="--dot:#c9a227"></span>
+    </button>
+    <button class="tab" id="tab-makassar-bugis" role="tab" aria-selected="false" aria-controls="panel-makassar-bugis" data-key="makassar-bugis" tabindex="-1">
+      <span class="tab-letter">D</span> Makassar–Bugis
+      <span class="tab-dot" style="--dot:#6b1f24"></span>
+    </button>
+  </div>
+</div>
+
+<div class="shell">
+  <main>
+    <section class="panel" id="panel-editorial" role="tabpanel" aria-labelledby="tab-editorial" data-key="editorial" tabindex="0">
+      <div class="panel-head">
+        <span class="panel-index">01</span>
+        <h2>Editorial</h2>
+        <p class="panel-sub">Tenang, tipografis, dan terasa seperti halaman majalah.</p>
+        <div class="mood"><span>modern</span><span>hangat</span><span>foto-led</span></div>
+      </div>
+
+      <div class="mockup">
+        <div class="browser">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="url">pria-wanita.com</div>
+          <div class="live">MOCKUP</div>
+        </div>
+        <div class="screen">
+          <div class="ed-hero">
+            <div class="ed-photo" aria-hidden="true"></div>
+            <div class="ed-top">
+              <span class="ed-mark">P <i>&amp;</i> W</span>
+              <span>02.07.2027 · Jakarta</span>
+            </div>
+            <div class="ed-content">
+              <span class="ed-eyebrow">The wedding of</span>
+              <h3 class="ed-names">Pria<br><em>&amp;</em> Wanita</h3>
+              <p class="ed-date">Jumat, 2 Juli 2027</p>
+              <span class="ed-cta">Buka undangan <span aria-hidden="true">→</span></span>
+            </div>
+            <span class="ed-side">Jakarta — Indonesia</span>
+            <div class="ed-bottom">
+              <span>01 / 07</span>
+              <span>Scroll</span>
+            </div>
+          </div>
+
+          <div class="ed-section">
+            <div class="ed-secthead">
+              <span>01 — The couple</span>
+              <span>Dua nama, satu cerita.</span>
+            </div>
+            <div class="ed-grid">
+              <p>Kami bertemu di Jakarta pada 2020, lalu tumbuh bersama lewat hal-hal kecil: perjalanan pulang, makan malam sederhana, dan percakapan yang tidak pernah selesai.</p>
+              <div class="ed-strip">
+                <img src="img/galery/galery-2.jpg" alt="">
+                <img src="img/galery/galery-3.jpg" alt="">
+                <img src="img/bg-prewed.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="detail">
+          <span class="detail-label">Palet</span>
+          <div class="swatches">
+            <span class="swatch"><i style="--sw:#f5f0e8"></i><b>Ivory</b><small>#F5F0E8</small></span>
+            <span class="swatch"><i style="--sw:#171614"></i><b>Ink</b><small>#171614</small></span>
+            <span class="swatch"><i style="--sw:#b4552d"></i><b>Terracotta</b><small>#B4552D</small></span>
+            <span class="swatch"><i style="--sw:#6c7a5c"></i><b>Sage</b><small>#6C7A5C</small></span>
+            <span class="swatch"><i style="--sw:#8c8579"></i><b>Warm gray</b><small>#8C8579</small></span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Tipografi</span>
+          <div class="spec-a">
+            <span class="spec-display">Fraunces</span>
+            <span class="spec-body">Inter Tight — teks, label, dan meta.</span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Signature</span>
+          <p>Nama besar rata kiri, nomor section, garis rambut, dan galeri yang digeser horizontal. Tanpa script font, tanpa pink, tanpa card.</p>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Cocok untuk</span>
+          <p>Pasangan modern dengan foto prewedding yang kuat; ingin terlihat mahal tanpa banyak ornamen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-art-deco" role="tabpanel" aria-labelledby="tab-art-deco" data-key="art-deco" tabindex="0" hidden>
+      <div class="panel-head">
+        <span class="panel-index">02</span>
+        <h2>Art Deco</h2>
+        <p class="panel-sub">Simetris, ceremonial, dan sedikit teatrikal.</p>
+        <div class="mood"><span>formal</span><span>klasik</span><span>malam</span></div>
+      </div>
+
+      <div class="mockup">
+        <div class="browser">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="url">pria-wanita.com</div>
+          <div class="live">MOCKUP</div>
+        </div>
+        <div class="screen">
+          <div class="ad-hero">
+            <svg class="ad-fan" viewBox="0 0 190 72" aria-hidden="true">
+              <g fill="none" stroke="#c8a96a" stroke-width="0.8">
+                <path d="M95 72 V8"></path>
+                <path d="M95 72 L55 20"></path>
+                <path d="M95 72 L135 20"></path>
+                <path d="M95 72 L28 42"></path>
+                <path d="M95 72 L162 42"></path>
+                <path d="M38 62 A62 62 0 0 1 152 62"></path>
+                <path d="M54 57 A44 44 0 0 1 136 57"></path>
+              </g>
+            </svg>
+
+            <div class="ad-frame">
+              <span class="ad-corner tl"></span>
+              <span class="ad-corner tr"></span>
+              <span class="ad-corner bl"></span>
+              <span class="ad-corner br"></span>
+              <span class="ad-top">The wedding celebration</span>
+              <div class="ad-mono"><span>P <i>&amp;</i> W</span></div>
+              <h3 class="ad-names">Pria <i>&amp;</i> Wanita</h3>
+              <div class="ad-rule"><span></span><b>02 · 07 · 2027</b><span></span></div>
+              <p class="ad-place">Jakarta, Indonesia</p>
+            </div>
+          </div>
+
+          <div class="ad-section">
+            <span class="ad-label">Rangkaian acara</span>
+            <div class="ad-events">
+              <div>
+                <h4>Akad Nikah</h4>
+                <p>08.00 — 10.00</p>
+                <span>Jumat, 2 Juli 2027</span>
+              </div>
+              <div class="ad-divider" aria-hidden="true"></div>
+              <div>
+                <h4>Resepsi</h4>
+                <p>11.00 — selesai</p>
+                <span>Jumat, 2 Juli 2027</span>
+              </div>
+            </div>
+            <div class="ad-ticket">
+              <span>RSVP</span>
+              <span>Konfirmasi kehadiran</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="detail">
+          <span class="detail-label">Palet</span>
+          <div class="swatches">
+            <span class="swatch"><i style="--sw:#0e2a2b"></i><b>Emerald</b><small>#0E2A2B</small></span>
+            <span class="swatch"><i style="--sw:#c8a96a"></i><b>Gold</b><small>#C8A96A</small></span>
+            <span class="swatch"><i style="--sw:#f7f3ea"></i><b>Cream</b><small>#F7F3EA</small></span>
+            <span class="swatch"><i style="--sw:#141414"></i><b>Black</b><small>#141414</small></span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Tipografi</span>
+          <div class="spec-b">
+            <span class="spec-display">Bodoni Moda</span>
+            <span class="spec-body">Jost — label, tanggal, dan teks pendukung.</span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Signature</span>
+          <p>Frame emas, monogram berlian, dan RSVP berbentuk tiket dengan perforasi. Semua simetris, tanpa foto besar di hero.</p>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Cocok untuk</span>
+          <p>Resepsi ballroom atau acara malam, tamu keluarga besar, dan nuansa adat yang ingin tetap formal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-heritage" role="tabpanel" aria-labelledby="tab-heritage" data-key="heritage" tabindex="0" hidden>
+      <div class="panel-head">
+        <span class="panel-index">03</span>
+        <h2>Heritage</h2>
+        <p class="panel-sub">Hangat, berakar, dan penuh karakter lokal.</p>
+        <div class="mood"><span>nusantara</span><span>hangat</span><span>duotone</span></div>
+      </div>
+
+      <div class="mockup">
+        <div class="browser">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="url">pria-wanita.com</div>
+          <div class="live">MOCKUP</div>
+        </div>
+        <div class="screen">
+          <div class="hr-hero">
+            <div class="hr-photo" aria-hidden="true"></div>
+            <div class="hr-frame">
+              <span class="hr-orn tl"></span>
+              <span class="hr-orn tr"></span>
+              <span class="hr-orn bl"></span>
+              <span class="hr-orn br"></span>
+              <span class="hr-top">Undangan pernikahan</span>
+              <h3 class="hr-names">Pria <i>&amp;</i> Wanita</h3>
+              <span class="hr-rule" aria-hidden="true"></span>
+              <p class="hr-date">Jumat, 2 Juli 2027</p>
+              <p class="hr-place">Jakarta</p>
+            </div>
+            <div class="hr-pattern" aria-hidden="true"></div>
+          </div>
+
+          <div class="hr-section">
+            <div class="hr-section-grid">
+              <div>
+                <span class="hr-eyebrow">Rangkaian acara</span>
+                <h4>Dengan penuh syukur</h4>
+                <div class="hr-events">
+                  <div>
+                    <h5>Akad Nikah</h5>
+                    <p>08.00 — 10.00 · Jumat, 2 Juli 2027</p>
+                  </div>
+                  <div>
+                    <h5>Resepsi</h5>
+                    <p>11.00 — selesai · Jumat, 2 Juli 2027</p>
+                  </div>
+                </div>
+              </div>
+              <div class="hr-inset">
+                <img src="img/galery/galery-2.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="detail">
+          <span class="detail-label">Palet</span>
+          <div class="swatches">
+            <span class="swatch"><i style="--sw:#3b1f1b"></i><b>Maroon</b><small>#3B1F1B</small></span>
+            <span class="swatch"><i style="--sw:#c9a227"></i><b>Gold</b><small>#C9A227</small></span>
+            <span class="swatch"><i style="--sw:#efe6d8"></i><b>Ivory</b><small>#EFE6D8</small></span>
+            <span class="swatch"><i style="--sw:#1f3a34"></i><b>Forest</b><small>#1F3A34</small></span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Tipografi</span>
+          <div class="spec-c">
+            <span class="spec-display">Marcellus</span>
+            <span class="spec-body">Cormorant Garamond — teks, tanggal, dan detail.</span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Signature</span>
+          <p>Foto duotone maroon, frame ornamen, dan pola batik yang dipakai tipis. Bukan motif tempelan, tapi irama halaman.</p>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Cocok untuk</span>
+          <p>Ingin menonjolkan identitas daerah atau adat; tamu yang menghargai detail ceremonial. Motif dan sapaan bisa disesuaikan dengan daerah Anda.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-makassar-bugis" role="tabpanel" aria-labelledby="tab-makassar-bugis" data-key="makassar-bugis" tabindex="0" hidden>
+      <div class="panel-head">
+        <span class="panel-index">04</span>
+        <h2>Editorial — Makassar × Bugis</h2>
+        <p class="panel-sub">Editorial yang sama, dengan warna dan satu detail tenun yang membawa dua garis keturunan.</p>
+        <div class="mood"><span>adat halus</span><span>maroon</span><span>tenun</span></div>
+      </div>
+
+      <div class="mockup">
+        <div class="browser">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="url">pria-wanita.com</div>
+          <div class="live">MOCKUP</div>
+        </div>
+        <div class="screen">
+          <div class="ed-hero ed-hero--mb">
+            <div class="ed-photo ed-photo--mb" aria-hidden="true"></div>
+            <div class="ed-top">
+              <span class="ed-mark">P <i>&amp;</i> W</span>
+              <span><b class="mb-gold">Makassar × Bugis</b> · 02.07.2027</span>
+            </div>
+            <div class="ed-content">
+              <span class="ed-eyebrow">The wedding of</span>
+              <h3 class="ed-names">Pria<br><em>&amp;</em> Wanita</h3>
+              <p class="ed-date">Jumat, 2 Juli 2027</p>
+              <span class="ed-cta">Buka undangan <span aria-hidden="true">→</span></span>
+            </div>
+            <span class="ed-side">Makassar — Bugis</span>
+            <div class="ed-bottom">
+              <span>01 / 07</span>
+              <span>Scroll</span>
+            </div>
+          </div>
+
+          <div class="mb-tenun" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+          <div class="ed-section ed-section--mb">
+            <div class="ed-secthead">
+              <span>01 — The couple</span>
+              <span>Dua garis, satu cerita.</span>
+            </div>
+            <div class="ed-grid">
+              <p>Kami bertemu di Jakarta pada 2020, lalu tumbuh bersama lewat hal-hal kecil. Dari Makassar dan Bugis, kami membawa dua tradisi ke satu rumah.</p>
+              <div class="ed-strip">
+                <img src="img/galery/galery-1.jpg" alt="">
+                <img src="img/galery/galery-3.jpg" alt="">
+                <img src="img/bg-prewed.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="detail">
+          <span class="detail-label">Palet</span>
+          <div class="swatches">
+            <span class="swatch"><i style="--sw:#f6f1e7"></i><b>Ivory</b><small>#F6F1E7</small></span>
+            <span class="swatch"><i style="--sw:#1a1714"></i><b>Ink</b><small>#1A1714</small></span>
+            <span class="swatch"><i style="--sw:#6b1f24"></i><b>Maroon</b><small>#6B1F24</small></span>
+            <span class="swatch"><i style="--sw:#b8912f"></i><b>Gold</b><small>#B8912F</small></span>
+            <span class="swatch"><i style="--sw:#24463a"></i><b>Deep green</b><small>#24463A</small></span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Tipografi</span>
+          <div class="spec-a">
+            <span class="spec-display">Fraunces</span>
+            <span class="spec-body">Inter Tight — tetap modern, tidak memakai font etnik.</span>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Signature</span>
+          <p>Tenun band maroon–gold–hijau sebagai pembatas, garis gold pada label dan ampersand, serta meta “Makassar × Bugis” di hero.</p>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Cocok untuk</span>
+          <p>Pasangan Makassar–Bugis yang ingin nuansa adat halus: terasa dari warna dan satu detail tenun, bukan dari ornamen penuh.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="compare" aria-labelledby="compare-title">
+    <span class="eyebrow">Side by side</span>
+    <h2 id="compare-title">Perbandingan singkat</h2>
+    <div class="compare-grid">
+      <article class="compare-card">
+        <span class="letter">A</span>
+        <h3>Editorial</h3>
+        <dl>
+          <dt>Mood</dt><dd>Quiet luxury, tenang, tipografis.</dd>
+          <dt>Font</dt><dd>Fraunces + Inter Tight</dd>
+          <dt>Warna</dt><dd>Ivory, ink, terracotta, sage</dd>
+          <dt>Paling cocok</dt><dd>Modern, foto-led, ingin terlihat mahal.</dd>
+        </dl>
+      </article>
+      <article class="compare-card">
+        <span class="letter">B</span>
+        <h3>Art Deco</h3>
+        <dl>
+          <dt>Mood</dt><dd>Formal, ceremonial, teatrikal.</dd>
+          <dt>Font</dt><dd>Bodoni Moda + Jost</dd>
+          <dt>Warna</dt><dd>Emerald, gold, cream</dd>
+          <dt>Paling cocok</dt><dd>Ballroom, acara malam, tamu besar.</dd>
+        </dl>
+      </article>
+      <article class="compare-card">
+        <span class="letter">C</span>
+        <h3>Heritage</h3>
+        <dl>
+          <dt>Mood</dt><dd>Hangat, berakar, personal.</dd>
+          <dt>Font</dt><dd>Marcellus + Cormorant</dd>
+          <dt>Warna</dt><dd>Maroon, gold, ivory</dd>
+          <dt>Paling cocok</dt><dd>Identitas adat/daerah, detail ceremonial.</dd>
+        </dl>
+      </article>
+      <article class="compare-card">
+        <span class="letter">D</span>
+        <h3>Makassar × Bugis</h3>
+        <dl>
+          <dt>Mood</dt><dd>Editorial dengan adat halus.</dd>
+          <dt>Font</dt><dd>Fraunces + Inter Tight</dd>
+          <dt>Warna</dt><dd>Ivory, maroon, gold, deep green</dd>
+          <dt>Paling cocok</dt><dd>Nuansa Makassar–Bugis tanpa ornamen penuh.</dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <aside class="note">
+    <span class="eyebrow">Rekomendasi</span>
+    <p>Kalau ingin aman tapi tetap berbeda, ambil <strong>Editorial</strong>. Kalau ingin editorial dengan nuansa Makassar–Bugis, ambil <strong>D</strong> — warna dan tenun band-nya cukup kuat tanpa kehilangan ketenangan. <strong>Heritage</strong> paling berkarakter dan <strong>Art Deco</strong> paling formal, tapi keduanya paling mudah terasa berlebihan kalau ornamentnya tidak dikendalikan.</p>
+  </aside>
+
+  <footer class="foot">
+    <span>Mockup statis · foto dari proyek</span>
+    <span>Belum dieksekusi ke index.html</span>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+    var keys = tabs.map(function (tab) { return tab.dataset.key; });
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function activate(key, focusTab, scroll) {
+      if (keys.indexOf(key) === -1) key = keys[0];
+
+      tabs.forEach(function (tab) {
+        var selected = tab.dataset.key === key;
+        tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+        tab.tabIndex = selected ? 0 : -1;
+      });
+
+      panels.forEach(function (panel) {
+        panel.hidden = panel.dataset.key !== key;
+      });
+
+      if (focusTab) {
+        var activeTab = document.getElementById('tab-' + key);
+        if (activeTab) activeTab.focus();
+      }
+
+      if (scroll) {
+        var activePanel = document.getElementById('panel-' + key);
+        if (activePanel) {
+          activePanel.scrollIntoView({
+            behavior: reduceMotion ? 'auto' : 'smooth',
+            block: 'start'
+          });
+        }
+      }
+    }
+
+    function fromHash() {
+      var key = window.location.hash.replace('#', '');
+      activate(key || 'editorial', false, false);
+    }
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('click', function () {
+        var key = tab.dataset.key;
+        if (window.location.hash.replace('#', '') === key) {
+          activate(key, false, true);
+        } else {
+          window.location.hash = key;
+        }
+      });
+
+      tab.addEventListener('keydown', function (event) {
+        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+        event.preventDefault();
+        var next = (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        var nextKey = tabs[next].dataset.key;
+        window.location.hash = nextKey;
+        tabs[next].focus();
+        activate(nextKey, true, true);
+      });
+    });
+
+    window.addEventListener('hashchange', function () {
+      fromHash();
+      var key = window.location.hash.replace('#', '') || 'editorial';
+      var panel = document.getElementById('panel-' + key);
+      if (panel) {
+        panel.scrollIntoView({
+          behavior: reduceMotion ? 'auto' : 'smooth',
+          block: 'start'
+        });
+      }
+    });
+
+    fromHash();
+  })();
+</script>

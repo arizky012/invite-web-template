@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pria & Wanita — Undangan Pernikahan</title>
+  <meta name="description"
+    content="Undangan pernikahan Pria & Wanita, Jumat 2 Juli 2027 di Jakarta. Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami." />
+  <meta name="theme-color" content="#f14e93" />
+  <!-- Open Graph: ganti og:image dengan URL absolut (https://domain-anda.com/img/bg-prewed.jpg) setelah deploy agar preview WhatsApp muncul -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pria & Wanita — Undangan Pernikahan" />
+  <meta property="og:description"
+    content="Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami, Jumat 2 Juli 2027 di Jakarta." />
+  <meta property="og:image" content="img/bg-prewed.jpg" />
+  <meta property="og:locale" content="id_ID" />
+  <link rel="icon" href="img/man.png" type="image/png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sacramento&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <!-- simply count down -->
+  <link rel="stylesheet" href="countdown/themes/default.css" />
+  <script src="countdown/simplyCountdown.umd.js"></script>
+
+  <!-- Bootstrap Icon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <!-- defgult css -->
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+  <section id="hero" class="hero w-100 h-100 p-3 mx-auto text-center d-flex justify-content-center align-items-center">
+    <main class="main">
+      <h4>Kepada Bapak/Ibu/Saudara/i</h4>
+      <p class="guest-name" id="guest-name" hidden></p>
+      <div class="blur-text-container">
+        <h1>
+          <span class="blur-text pria" tabindex="0">Pria</span>
+          <span>&</span>
+          <span class="blur-text wanita" tabindex="0">Wanita</span>
+        </h1>
+        <!-- <h1>&</h1> -->
+      </div>
+      <p id="hero-status">Akan melangsungkan pernikahan dalam :</p>
+      <div class="simply-countdown"></div>
+      <a href="#home" id="open-invitation" class="btn btn-lg mt-4" onClick="enableScroll()">Lihat Undangan</a>
+    </main>
+  </section>
+
+  <nav class="navbar sticky-top navbar-expand-md mynavbar bg-body-transparant">
+    <div class="container">
+      <a class="navbar-brand" href="#">Pria&Wanita</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbarLight" aria-controls="offcanvasNavbarLight" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbarLight"
+        aria-labelledby="offcanvasNavbarLightLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLightLabel">
+            Pria&Wanita
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#info">Info</a>
+            <a class="nav-link" href="#story">Story</a>
+            <a class="nav-link" href="#galery">Galeri</a>
+            <a class="nav-link" href="#rsvp">RSVP</a>
+            <a class="nav-link" href="#gift">Gift</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="home">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+          <h2>Acara pernikahan</h2>
+          <h3>Diselenggarakan pada 2 Juli 2027 di Jakarta</h3>
+          <p>
+            Oleh karena itu, dengan segala hormat, kami bermaksud untuk
+            mengundang Bapak/Ibu, Saudara/i, untuk hadir pada acara pernikahan
+            kami.
+          </p>
+        </div>
+      </div>
+
+      <div class="row couple">
+        <div class="col-lg-6">
+          <div class="row">
+            <div class="col-8 text-end">
+              <h3>Name of Groom</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga
+                nesciunt, soluta eius laboriosam nulla, odit dignissimos,
+                officia cum qui facere aperiam deserunt? Nobis exercitationem
+                voluptates recusandae autem fugit. Perferendis, neque.
+              </p>
+              <p>
+                Putra dari Bpk. Lorem <br />
+                dan <br />
+                Ibu Ipsum
+              </p>
+            </div>
+            <div class="col-4">
+              <img src="img/man.png" alt="Mempelai pria" class="img-responsive rounded-circle" loading="lazy" />
+            </div>
+          </div>
+        </div>
+        <span class="heart"><i class="bi bi-heart-fill"></i></span>
+        <div class="col-lg-6">
+          <div class="row">
+            <div class="col-4">
+              <img src="img/woman.png" alt="Mempelai wanita" class="img-responsive rounded-circle" loading="lazy" />
+            </div>
+            <div class="col-8">
+              <h3>Name of Bride</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga
+                nesciunt, soluta eius laboriosam nulla, odit dignissimos,
+                officia cum qui facere aperiam deserunt? Nobis exercitationem
+                voluptates recusandae autem fugit. Perferendis, neque.
+              </p>
+              <p>
+                Putri dari Bpk. Lorem <br />
+                dan <br />
+                Ibu Ipsum
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="info" class="info">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <h2>Informasi Acara</h2>
+          <p class="alamat">Alamat : Istana Negara <br> Jl. Veteran, RT.2/RW.3, Gambir, Kecamatan Gambir, Kota Jakarta
+            Pusat</p>
+          <div class="info-actions">
+            <a href="https://maps.app.goo.gl/ieo5ff8uyAfjiK3K6" target="_blank" rel="noopener noreferrer"
+              class="btn btn-light btn-sm">
+              <i class="bi bi-geo-alt"></i> Buka Peta
+            </a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pernikahan%20Pria%20%26%20Wanita&amp;dates=20270702T010000Z/20270702T060000Z&amp;details=Akad%20Nikah%2008.00-10.00%20WIB%2C%20Resepsi%2011.00-selesai%20WIB&amp;location=Istana%20Negara%2C%20Jakarta"
+              target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm">
+              <i class="bi bi-calendar-plus"></i> Simpan Tanggal
+            </a>
+          </div>
+          <p class="description">Diharapkan untuk tidak salah alamat dan tanggal. Manakala tiba di tujuan namun tidak
+            ada tanda-tanda pernikahan, boleh jadi Anda salah tempat, atau salah jadwal.</p>
+          <div class="ratio ratio-16x9 map-embed">
+            <iframe src="https://www.google.com/maps?q=Istana%20Negara%20Jakarta&amp;output=embed"
+              title="Lokasi acara pernikahan" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center mt-4">
+        <div class="col-md-5 col-10">
+          <div class="card text-center text-bg-light mb-5">
+            <div class="card-header">
+              Akad Nikah
+            </div>
+            <div class="card-body">
+              <div class="row justify-content-center">
+                <div class="col-md-6">
+                  <i class="bi bi-clock d-block"></i>
+                  <span>08.00 - 10.00</span>
+                </div>
+                <div class="col-md-6">
+                  <i class="bi bi-calendar3 d-block"></i>
+                  <span>Jumat, 2 Juli 2027</span>
+                </div>
+              </div>
+
+            </div>
+            <div class="card-footer">
+              Saat acara akad diharapkan untuk kondusif menjaga kekhidmatan dan kekhusyuan seluruh prosesi.
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5 col-10">
+          <div class="card text-center text-bg-light">
+            <div class="card-header">
+              Resepsi
+            </div>
+            <div class="card-body">
+              <div class="row justify-content-center">
+                <div class="col-md-6">
+                  <i class="bi bi-clock d-block"></i>
+                  <span>11.00 - Selesai</span>
+                </div>
+                <div class="col-md-6">
+                  <i class="bi bi-calendar3 d-block"></i>
+                  <span>Jumat, 2 Juli 2027</span>
+                </div>
+              </div>
+
+            </div>
+            <div class="card-footer">
+              Saat acara resepsi diharapkan untuk kondusif menjaga ketertiban dan kenyamanan seluruh tamu.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Perjalanan Kami</span>
+          <h2>Cerita Kami</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod, necessitatibus. Modi dolor perspiciatis
+            minus saepe.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <ul class="timeline">
+            <li>
+              <div class="timeline-image" style="background-image: url(img/img-story-1.jpeg);"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Pertama Bertemu</h3>
+                  <span>1 Januari 2020</span>
+                </div>
+                <div class="timeline-body">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla sapiente, eligendi cum odit facere
+                    libero.</p>
+                </div>
+              </div>
+            </li>
+            <li class="timeline-inverted">
+              <div class="timeline-image" style="background-image: url(img/img-story-2.jpg);"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Mulai Berpacaran</h3>
+                  <span>1 Januari 2021</span>
+                </div>
+                <div class="timeline-body">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla sapiente, eligendi cum odit facere
+                    libero.</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-image" style="background-image: url(img/img-story-3.jpg);"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Mengutarakan Tujuan</h3>
+                  <span>1 Januari 2022</span>
+                </div>
+                <div class="timeline-body">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maxime voluptatem voluptates corporis
+                  voluptatibus, in vel deleniti rem officiis mollitia aspernatur.
+                </div>
+              </div>
+            </li>
+            <li class="timeline-inverted">
+              <div class="timeline-image" style="background-image: url(img/img-story-4.jpg);"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Lamaran</h3>
+                  <span>1 Januari 2023</span>
+                </div>
+                <div class="timeline-body">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla sapiente, eligendi cum odit facere
+                    libero.</p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galery" class="galery">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Memori Kisah Kami</span>
+          <h2>Galeri Foto</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod, necessitatibus. Modi dolor perspiciatis
+            minus saepe.</p>
+        </div>
+      </div>
+      <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-center">
+        <div class="col mt-3">
+          <a href="img/galery/galery-1.jpg" data-toggle="lightbox" data-caption="Momen kebersamaan kami"
+            data-gallery="galery">
+            <img src="img/galery/galery-1.jpg" alt="Momen kebersamaan kami 1" class="img-fluid w-100 rounded"
+              loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="img/galery/galery-2.jpg" data-toggle="lightbox" data-caption="Momen kebersamaan kami"
+            data-gallery="galery">
+            <img src="img/galery/galery-2.jpg" alt="Momen kebersamaan kami 2" class="img-fluid w-100 rounded"
+              loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="img/galery/galery-3.jpg" data-toggle="lightbox" data-caption="Momen kebersamaan kami"
+            data-gallery="galery">
+            <img src="img/galery/galery-3.jpg" alt="Momen kebersamaan kami 3" class="img-fluid w-100 rounded"
+              loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="img/galery/galery-4.jpg" data-toggle="lightbox" data-caption="Momen kebersamaan kami"
+            data-gallery="galery">
+            <img src="img/galery/galery-4.jpg" alt="Momen kebersamaan kami 4" class="img-fluid w-100 rounded"
+              loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="rsvp" class="rsvp">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <h2>Konfirmasi Kehadiran</h2>
+          <p>Isi form di bawah ini untuk melakukan konfirmasi kehadiran.</p>
+        </div>
+      </div>
+      <form class="row row-cols-md-auto g-3 align-items-center justify-content-center" method="POST"
+        action="https://script.google.com/macros/s/AKfycbx7awKlWwXDCTLdUzBbudmlcjhlcj9_-TP9oFdofC32PM5sCdzn9caENiq8BS86pB_aHg/exec"
+        id="my-form">
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="nama" class="form-label">Nama</label>
+            <input type="text" class="form-control" id="nama" name="nama" autocomplete="name" maxlength="100"
+              placeholder="Nama Anda" required>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="jumlah" class="form-label">Jumlah</label>
+            <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="3" step="1" value="1"
+              inputmode="numeric" required>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="status" class="form-label">Konfirmasi</label>
+            <select name="status" id="status" class="form-select" required>
+              <option value="" disabled selected>Pilih Status</option>
+              <option value="Hadir">Hadir</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select>
+          </div>
+        </div>
+        <div class="col-12" style="margin-top:35px">
+          <button type="submit" class="btn btn-primary">Kirim</button>
+        </div>
+      </form>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-8 col-10 text-center">
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-5">
+        <div class="col-md-8 col-10 text-center">
+          <h3 class="wishes-title">Ucapan &amp; Doa</h3>
+          <p>Kirimkan ucapan dan doa terbaik Anda untuk kami.</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10">
+          <form id="wishes-form" class="wishes-form">
+            <div class="mb-3">
+              <label for="wish-nama" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="wish-nama" name="nama" maxlength="60"
+                placeholder="Nama Anda" required>
+            </div>
+            <div class="mb-3">
+              <label for="wish-pesan" class="form-label">Ucapan &amp; Doa</label>
+              <textarea class="form-control" id="wish-pesan" name="ucapan" rows="3" maxlength="500"
+                placeholder="Tulis ucapan dan doa..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Ucapan</button>
+            <p id="wish-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div id="wishes-list" class="wishes-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gift" class="gift">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <h2>Hadiah Pernikahan</h2>
+          <p>Tanpa mengurangi rasa hormat, bagi Anda yang ingin memberikan tanda kasih untuk kami, dapat melalui:</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-5 col-10">
+          <div class="card text-center mb-4">
+            <div class="card-body">
+              <h5 class="card-title">Bank BCA</h5>
+              <p class="mb-1">No. Rekening</p>
+              <p class="account-number">1234567890</p>
+              <p class="mb-2">a.n. Nama Penerima</p>
+              <button class="btn btn-copy" type="button" data-copy="1234567890">
+                <i class="bi bi-clipboard"></i> Salin
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5 col-10">
+          <div class="card text-center mb-4">
+            <div class="card-body">
+              <h5 class="card-title">E-Wallet (DANA / OVO / Gopay)</h5>
+              <p class="mb-1">No. HP</p>
+              <p class="account-number">081234567890</p>
+              <p class="mb-2">a.n. Nama Penerima</p>
+              <button class="btn btn-copy" type="button" data-copy="081234567890">
+                <i class="bi bi-clipboard"></i> Salin
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <p class="gift-note">Hadiah juga dapat dikirim ke alamat: Jl. Contoh No. 1, Jakarta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="closing" class="closing">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10">
+          <p class="closing-label">Terima Kasih</p>
+          <h2>Pria &amp; Wanita</h2>
+          <p>Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan
+            memberikan doa restu.</p>
+          <p class="closing-date">Jumat, 2 Juli 2027</p>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>Dibuat dengan <i class="bi bi-heart-fill"></i> untuk hari bahagia kami.</p>
+    </footer>
+  </section>
+
+  <div class="floating-actions">
+    <button type="button" class="fab" id="share-btn" aria-label="Bagikan undangan" title="Bagikan undangan">
+      <i class="bi bi-share-fill"></i>
+    </button>
+    <button type="button" class="fab" id="music-btn" aria-label="Putar musik" title="Putar musik" hidden>
+      <i class="bi bi-music-note-beamed"></i>
+    </button>
+  </div>
+
+  <div id="toast" class="toast-message" role="status" aria-live="polite"></div>
+
+  <!-- Letakkan file musik di audio/wedding.mp3 -->
+  <audio id="bg-music" loop preload="metadata" src="audio/wedding.mp3"></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <!-- lightbox -->
+  <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.5/dist/index.bundle.min.js"></script>
+
+  <script>
+    simplyCountdown(".simply-countdown", {
+      year: 2027, // Target year (required)
+      month: 7, // Target month [1-12] (required)
+      day: 2, // Target day [1-31] (required)
+      hours: 8, // Target hour [0-23], default: 0
+      minutes: 0, // Target minute [0-59], default: 0
+      seconds: 0, // Target second [0-59], default: 0
+      words: {
+        // Custom labels, with lambda for plurals
+        days: {
+          root: " hari",
+          lambda: (root, n) => (n > 1 ? root + "" : root),
+        },
+        hours: {
+          root: " jam",
+          lambda: (root, n) => (n > 1 ? root + "" : root),
+        },
+        minutes: {
+          root: " menit",
+          lambda: (root, n) => (n > 1 ? root + "" : root),
+        },
+        seconds: {
+          root: "  detik",
+          lambda: (root, n) => (n > 1 ? root + "" : root),
+        },
+      },
+    });
+
+    // Jika tanggal acara sudah lewat, sembunyikan countdown
+    const weddingDate = new Date(2027, 6, 2, 8, 0, 0);
+    if (weddingDate.getTime() < Date.now()) {
+      const countdown = document.querySelector('.simply-countdown');
+      if (countdown) countdown.hidden = true;
+      const heroText = document.getElementById('hero-status');
+      if (heroText) heroText.textContent = 'Kami telah menikah. Terima kasih atas doa dan restunya.';
+    }
+  </script>
+  <script>
+    const stickyTop = document.querySelector('.sticky-top');
+    const offcanvas = document.querySelector('.offcanvas');
+
+    if (offcanvas) {
+      offcanvas.addEventListener('show.bs.offcanvas', function () {
+        if (stickyTop) stickyTop.style.overflow = 'visible';
+      });
+      offcanvas.addEventListener('hidden.bs.offcanvas', function () {
+        if (stickyTop) stickyTop.style.overflow = 'hidden';
+      });
+
+      // Tutup menu mobile setelah link diklik
+      offcanvas.querySelectorAll('.nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const instance = bootstrap.Offcanvas.getInstance(offcanvas);
+          if (instance) instance.hide();
+        });
+      });
+    }
+  </script>
+
+  <script>
+    const rootElement = document.documentElement;
+    let lockedScrollTop = 0;
+    let lockedScrollLeft = 0;
+
+    function disableScroll() {
+      lockedScrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      lockedScrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
+
+      window.onscroll = function () {
+        window.scrollTo(lockedScrollTop, lockedScrollLeft);
+      };
+      rootElement.style.scrollBehavior = 'auto';
+    }
+
+    function enableScroll() {
+      window.onscroll = null;
+      rootElement.style.scrollBehavior = 'smooth';
+      try {
+        localStorage.setItem('opened', 'true');
+      } catch (error) {
+        // localStorage bisa diblokir di mode privat
+      }
+    }
+
+    let hasOpened = false;
+    try {
+      hasOpened = localStorage.getItem('opened') === 'true';
+    } catch (error) {
+      hasOpened = false;
+    }
+
+    if (!hasOpened && !location.hash) {
+      disableScroll();
+    }
+  </script>
+  <script>
+    // Form RSVP: validasi, loading state, dan pesan status
+    const form = document.getElementById('my-form');
+    const formStatus = document.getElementById('form-status');
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const button = form.querySelector('button[type="submit"]');
+      const originalText = button.innerHTML;
+
+      button.disabled = true;
+      button.textContent = 'Mengirim...';
+      formStatus.textContent = '';
+      formStatus.className = 'form-status';
+
+      try {
+        // mode no-cors diperlukan karena Google Apps Script mengalihkan ke domain lain
+        await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          mode: 'no-cors'
+        });
+
+        formStatus.textContent = 'Terima kasih! Konfirmasi kehadiran Anda sudah terkirim.';
+        formStatus.classList.add('success');
+        form.reset();
+      } catch (error) {
+        formStatus.textContent = 'Maaf, konfirmasi gagal terkirim. Silakan coba lagi.';
+        formStatus.classList.add('error');
+      } finally {
+        button.disabled = false;
+        button.innerHTML = originalText;
+      }
+    });
+  </script>
+  <script>
+    // Tombol salin nomor rekening
+    document.querySelectorAll('[data-copy]').forEach(function (button) {
+      button.addEventListener('click', async function () {
+        const text = button.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (error) {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          document.execCommand('copy');
+          textarea.remove();
+        }
+
+        const original = button.innerHTML;
+        button.innerHTML = '<i class="bi bi-check2"></i> Tersalin';
+        setTimeout(function () {
+          button.innerHTML = original;
+        }, 2000);
+      });
+    });
+  </script>
+  <script>
+    // Scrollspy: tandai menu aktif sesuai section yang terlihat
+    const navLinks = document.querySelectorAll('.mynavbar .nav-link');
+    const sections = document.querySelectorAll('section[id]');
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.id === 'hero' ? 'home' : entry.target.id;
+          navLinks.forEach(function (link) {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+
+      sections.forEach(function (section) {
+        observer.observe(section);
+      });
+    }
+  </script>
+  <script>
+    // Nama tamu dari URL: index.html?to=Nama%20Tamu
+    const guestNameEl = document.getElementById('guest-name');
+    const guestParams = new URLSearchParams(location.search);
+    const guestName = (guestParams.get('to') || guestParams.get('nama') || '').trim();
+
+    if (guestName) {
+      guestNameEl.textContent = guestName.slice(0, 80);
+      guestNameEl.hidden = false;
+    }
+  </script>
+  <script>
+    // Backsound: dimulai setelah tamu menekan "Lihat Undangan" (kebijakan autoplay browser)
+    const music = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    let musicAvailable = true;
+
+    function updateMusicIcon() {
+      const playing = !music.paused && !music.ended;
+      musicBtn.hidden = false;
+      musicBtn.innerHTML = playing ? '<i class="bi bi-pause-fill"></i>' : '<i class="bi bi-music-note-beamed"></i>';
+      musicBtn.setAttribute('aria-label', playing ? 'Jeda musik' : 'Putar musik');
+      musicBtn.title = playing ? 'Jeda musik' : 'Putar musik';
+    }
+
+    function startMusic() {
+      if (!musicAvailable) return;
+      const playPromise = music.play();
+      if (playPromise && playPromise.catch) {
+        playPromise.catch(function () {
+          // Autoplay diblokir atau file musik belum tersedia
+        });
+      }
+    }
+
+    music.addEventListener('play', updateMusicIcon);
+    music.addEventListener('pause', updateMusicIcon);
+    music.addEventListener('loadedmetadata', function () {
+      if (musicAvailable) musicBtn.hidden = false;
+    });
+    music.addEventListener('error', function () {
+      musicAvailable = false;
+      musicBtn.hidden = true;
+    });
+
+    musicBtn.addEventListener('click', function () {
+      if (music.paused) startMusic(); else music.pause();
+    });
+
+    document.getElementById('open-invitation').addEventListener('click', startMusic);
+  </script>
+  <script>
+    // Tombol bagikan undangan
+    const toast = document.getElementById('toast');
+    let toastTimer;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        toast.classList.remove('show');
+      }, 2500);
+    }
+
+    document.getElementById('share-btn').addEventListener('click', async function () {
+      const url = location.href.split(/[?#]/)[0];
+      const shareData = {
+        title: 'Undangan Pernikahan Pria & Wanita',
+        text: 'Kami mengundang Anda untuk hadir di pernikahan kami, Jumat 2 Juli 2027.',
+        url: url
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (error) {
+          if (error.name === 'AbortError') return;
+        }
+      }
+
+      try {
+        await navigator.clipboard.writeText(url);
+        showToast('Link undangan berhasil disalin.');
+      } catch (error) {
+        window.prompt('Salin link undangan:', url);
+      }
+    });
+  </script>
+  <script>
+    // Ucapan & Doa (tersimpan di localStorage browser pengunjung)
+    // Opsional: isi WISHES_API dengan URL Apps Script/webhook yang menerima field nama & ucapan
+    // agar ucapan tersimpan online dan bisa dibaca semua tamu.
+    const WISHES_API = '';
+    const WISHES_KEY = 'wedding-wishes';
+    const wishesForm = document.getElementById('wishes-form');
+    const wishesList = document.getElementById('wishes-list');
+    const wishStatus = document.getElementById('wish-status');
+
+    function loadWishes() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(WISHES_KEY));
+        return Array.isArray(saved) ? saved : [];
+      } catch (error) {
+        return [];
+      }
+    }
+
+    function saveWishes(wishes) {
+      try {
+        localStorage.setItem(WISHES_KEY, JSON.stringify(wishes));
+      } catch (error) {
+        // localStorage bisa diblokir di mode privat
+      }
+    }
+
+    function renderWishes() {
+      const wishes = loadWishes();
+      wishesList.textContent = '';
+
+      if (!wishes.length) {
+        const empty = document.createElement('p');
+        empty.className = 'wish-empty';
+        empty.textContent = 'Belum ada ucapan. Jadilah yang pertama!';
+        wishesList.appendChild(empty);
+        return;
+      }
+
+      wishes.slice().reverse().forEach(function (wish) {
+        const item = document.createElement('div');
+        item.className = 'wish-item';
+
+        const name = document.createElement('p');
+        name.className = 'wish-name';
+        name.textContent = wish.nama;
+
+        const text = document.createElement('p');
+        text.className = 'wish-text';
+        text.textContent = wish.ucapan;
+
+        const time = document.createElement('p');
+        time.className = 'wish-time';
+        time.textContent = new Date(wish.time).toLocaleString('id-ID', {
+          dateStyle: 'medium',
+          timeStyle: 'short'
+        });
+
+        item.append(name, text, time);
+        wishesList.appendChild(item);
+      });
+    }
+
+    wishesForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      if (!wishesForm.checkValidity()) {
+        wishesForm.reportValidity();
+        return;
+      }
+
+      const button = wishesForm.querySelector('button[type="submit"]');
+      const originalText = button.innerHTML;
+      const nama = document.getElementById('wish-nama').value.trim();
+      const ucapan = document.getElementById('wish-pesan').value.trim();
+
+      button.disabled = true;
+      button.textContent = 'Mengirim...';
+      wishStatus.textContent = '';
+      wishStatus.className = 'form-status';
+
+      const wishes = loadWishes();
+      wishes.push({ nama: nama, ucapan: ucapan, time: Date.now() });
+      saveWishes(wishes);
+      renderWishes();
+
+      if (WISHES_API) {
+        try {
+          await fetch(WISHES_API, {
+            method: 'POST',
+            body: new FormData(wishesForm),
+            mode: 'no-cors'
+          });
+        } catch (error) {
+          // Ucapan tetap tampil di perangkat ini meski pengiriman online gagal
+        }
+      }
+
+      wishesForm.reset();
+      button.disabled = false;
+      button.innerHTML = originalText;
+      wishStatus.textContent = 'Terima kasih atas ucapan dan doa Anda.';
+      wishStatus.classList.add('success');
+    });
+
+    renderWishes();
+  </script>
+</body>
+
+</html>
